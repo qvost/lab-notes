@@ -27,3 +27,5 @@ All notable project changes are recorded here.
 - `2026-11-29 22:07`: docs(quantization): refine simd-avx512-l2-distance analysis
 
 - `2026-11-29 22:07`: docs(engine): refine virtual-clock-monotonic-drift analysis
+
+- `2026-11-29 22:07`: docs(engine): refine virtual-clock-monotonic-drift analysis
