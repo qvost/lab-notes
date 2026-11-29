@@ -1,0 +1,11 @@
+{
+  "suite": "engine",
+  "case": "virtual-clock-monotonic-drift",
+  "updated_at": "2026-11-29T22:07:39.561023+05:45",
+  "seed": 89246,
+  "expected_invariants": [
+    "no_lost_events",
+    "bounded_drift",
+    "monotonic_cursor"
+  ]
+}
