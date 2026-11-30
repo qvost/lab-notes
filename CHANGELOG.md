@@ -29,3 +29,5 @@ All notable project changes are recorded here.
 - `2026-11-29 22:07`: docs(engine): refine virtual-clock-monotonic-drift analysis
 
 - `2026-11-29 22:07`: docs(engine): refine virtual-clock-monotonic-drift analysis
+
+- `2026-11-30 09:55`: docs(linux): refine io-uring-sqpoll-batching analysis
