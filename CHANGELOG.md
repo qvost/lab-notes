@@ -37,3 +37,5 @@ All notable project changes are recorded here.
 - `2026-11-30 21:43`: docs(quantization): add hnsw-binary-prefilter-recall analysis
 
 - `2026-11-30 21:43`: docs(engine): refine virtual-clock-monotonic-drift analysis
+
+- `2026-12-01 12:31`: docs(quantization): add simd-avx512-l2-distance analysis
