@@ -1,0 +1,10 @@
+# Epoll Edge Drain Invariants
+
+- **Domain:** `linux`
+- **Created:** `2026-12-01 12:31:04 +0545`
+
+## Summary
+Handling EAGAIN starvation boundaries across multi-threaded epoll worker pools.
+
+## Invariants & Observations
+- Verified memory ordering and cache-line alignment boundaries at `2026-12-01 12:31:04 +0545`.
