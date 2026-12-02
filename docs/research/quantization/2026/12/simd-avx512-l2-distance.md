@@ -8,3 +8,6 @@ Unrolled AVX-512 horizontal sum intrinsics for quantized 768-d embedding distanc
 
 ## Invariants & Observations
 - Verified memory ordering and cache-line alignment boundaries at `2026-12-01 12:31:04 +0545`.
+
+### Revision (2026-12-02 09:26:58 +0545)
+- Re-validated boundary conditions for `simd-avx512-l2-distance` under contention.
