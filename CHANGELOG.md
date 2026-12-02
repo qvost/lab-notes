@@ -41,3 +41,5 @@ All notable project changes are recorded here.
 - `2026-12-01 12:31`: docs(quantization): add simd-avx512-l2-distance analysis
 
 - `2026-12-01 12:31`: docs(linux): add epoll-edge-drain-invariants analysis
+
+- `2026-12-02 09:26`: docs(linux): refine uffd-wp-async-dirty-pages analysis
