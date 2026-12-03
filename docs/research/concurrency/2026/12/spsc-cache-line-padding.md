@@ -1,0 +1,10 @@
+# Spsc Cache Line Padding
+
+- **Domain:** `concurrency`
+- **Created:** `2026-12-03 05:48:32 +0545`
+
+## Summary
+Eliminating false sharing between atomic head and tail cursors on 64-byte cache lines.
+
+## Invariants & Observations
+- Verified memory ordering and cache-line alignment boundaries at `2026-12-03 05:48:32 +0545`.
