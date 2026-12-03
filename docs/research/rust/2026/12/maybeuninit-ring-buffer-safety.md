@@ -8,3 +8,6 @@ Drop-safety invariants when recycling uninitialized slots in fixed-capacity lock
 
 ## Invariants & Observations
 - Verified memory ordering and cache-line alignment boundaries at `2026-12-03 05:48:32 +0545`.
+
+### Revision (2026-12-03 05:48:32 +0545)
+- Re-validated boundary conditions for `maybeuninit-ring-buffer-safety` under contention.
