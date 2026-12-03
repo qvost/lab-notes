@@ -1,0 +1,10 @@
+# Maybeuninit Ring Buffer Safety
+
+- **Domain:** `rust`
+- **Created:** `2026-12-03 05:48:32 +0545`
+
+## Summary
+Drop-safety invariants when recycling uninitialized slots in fixed-capacity lock-free rings.
+
+## Invariants & Observations
+- Verified memory ordering and cache-line alignment boundaries at `2026-12-03 05:48:32 +0545`.
