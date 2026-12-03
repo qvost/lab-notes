@@ -8,3 +8,6 @@ Eliminating false sharing between atomic head and tail cursors on 64-byte cache 
 
 ## Invariants & Observations
 - Verified memory ordering and cache-line alignment boundaries at `2026-12-03 05:48:32 +0545`.
+
+### Revision (2026-12-03 05:48:32 +0545)
+- Re-validated boundary conditions for `spsc-cache-line-padding` under contention.
