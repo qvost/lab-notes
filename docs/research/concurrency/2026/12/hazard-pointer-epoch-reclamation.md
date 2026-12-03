@@ -1,0 +1,10 @@
+# Hazard Pointer Epoch Reclamation
+
+- **Domain:** `concurrency`
+- **Created:** `2026-12-03 05:48:32 +0545`
+
+## Summary
+Comparing bounded hazard-pointer scan overhead against EBR under high thread churn.
+
+## Invariants & Observations
+- Verified memory ordering and cache-line alignment boundaries at `2026-12-03 05:48:32 +0545`.
