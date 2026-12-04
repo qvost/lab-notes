@@ -8,3 +8,6 @@ Zero-syscall submission queue polling under sustained 4KB random read saturation
 
 ## Invariants & Observations
 - Verified memory ordering and cache-line alignment boundaries at `2026-12-03 05:48:32 +0545`.
+
+### Revision (2026-12-04 14:29:12 +0545)
+- Re-validated boundary conditions for `io-uring-sqpoll-batching` under contention.
