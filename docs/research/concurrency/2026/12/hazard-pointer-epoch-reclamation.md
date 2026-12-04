@@ -11,3 +11,6 @@ Comparing bounded hazard-pointer scan overhead against EBR under high thread chu
 
 ### Revision (2026-12-04 14:29:12 +0545)
 - Re-validated boundary conditions for `hazard-pointer-epoch-reclamation` under contention.
+
+### Revision (2026-12-04 14:29:12 +0545)
+- Re-validated boundary conditions for `hazard-pointer-epoch-reclamation` under contention.
