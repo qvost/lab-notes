@@ -73,3 +73,5 @@ All notable project changes are recorded here.
 - `2026-12-04 14:29`: docs(linux): refine io-uring-sqpoll-batching analysis
 
 - `2026-12-04 14:29`: docs(linux): refine epoll-edge-drain-invariants analysis
+
+- `2026-12-04 14:29`: docs(concurrency): refine spsc-cache-line-padding analysis
