@@ -69,3 +69,5 @@ All notable project changes are recorded here.
 - `2026-12-04 14:29`: docs(linux): refine io-uring-sqpoll-batching analysis
 
 - `2026-12-04 14:29`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
+
+- `2026-12-04 14:29`: docs(linux): refine io-uring-sqpoll-batching analysis
