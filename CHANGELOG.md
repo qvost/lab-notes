@@ -65,3 +65,5 @@ All notable project changes are recorded here.
 - `2026-12-03 08:58`: docs(engine): add seccomp-unotify-openat-filter analysis
 
 - `2026-12-04 14:29`: docs(concurrency): refine spsc-cache-line-padding analysis
+
+- `2026-12-04 14:29`: docs(linux): refine io-uring-sqpoll-batching analysis
