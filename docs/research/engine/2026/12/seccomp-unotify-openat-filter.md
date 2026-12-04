@@ -8,3 +8,6 @@ Intercepting filesystem metadata syscalls in userspace without ptrace stop-the-w
 
 ## Invariants & Observations
 - Verified memory ordering and cache-line alignment boundaries at `2026-12-03 08:58:33 +0545`.
+
+### Revision (2026-12-04 14:29:12 +0545)
+- Re-validated boundary conditions for `seccomp-unotify-openat-filter` under contention.
