@@ -87,3 +87,5 @@ All notable project changes are recorded here.
 - `2026-12-05 06:00`: docs(rust): refine maybeuninit-ring-buffer-safety analysis
 
 - `2026-12-05 06:00`: docs(linux): refine epoll-edge-drain-invariants analysis
+
+- `2026-12-05 06:00`: docs(linux): refine epoll-edge-drain-invariants analysis
