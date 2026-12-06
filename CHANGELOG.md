@@ -99,3 +99,5 @@ All notable project changes are recorded here.
 - `2026-12-06 05:45`: docs(quantization): refine simd-avx512-l2-distance analysis
 
 - `2026-12-06 05:45`: docs(linux): refine uffd-wp-async-dirty-pages analysis
+
+- `2026-12-06 05:45`: docs(engine): refine virtual-clock-monotonic-drift analysis
