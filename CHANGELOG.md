@@ -109,3 +109,5 @@ All notable project changes are recorded here.
 - `2026-12-06 05:45`: docs(engine): refine seccomp-unotify-openat-filter analysis
 
 - `2026-12-07 10:00`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
+
+- `2026-12-07 10:00`: docs(quantization): refine hnsw-binary-prefilter-recall analysis
