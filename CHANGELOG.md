@@ -127,3 +127,5 @@ All notable project changes are recorded here.
 - `2026-12-08 13:25`: docs(rust): refine maybeuninit-ring-buffer-safety analysis
 
 - `2026-12-08 13:25`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
+
+- `2026-12-08 13:25`: docs(concurrency): refine spsc-cache-line-padding analysis
