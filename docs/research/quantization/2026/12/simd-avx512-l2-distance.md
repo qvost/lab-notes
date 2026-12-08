@@ -32,3 +32,6 @@ Unrolled AVX-512 horizontal sum intrinsics for quantized 768-d embedding distanc
 
 ### Revision (2026-12-07 13:46:47 +0545)
 - Re-validated boundary conditions for `simd-avx512-l2-distance` under contention.
+
+### Revision (2026-12-08 13:25:14 +0545)
+- Re-validated boundary conditions for `simd-avx512-l2-distance` under contention.
