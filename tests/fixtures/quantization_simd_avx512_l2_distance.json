@@ -1,8 +1,8 @@
 {
   "suite": "quantization",
   "case": "simd-avx512-l2-distance",
-  "updated_at": "2026-12-07T10:00:24.143429+05:45",
-  "seed": 47707,
+  "updated_at": "2026-12-08T13:25:14.892933+05:45",
+  "seed": 70708,
   "expected_invariants": [
     "no_lost_events",
     "bounded_drift",
