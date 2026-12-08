@@ -1,8 +1,8 @@
 {
   "suite": "rust",
   "case": "maybeuninit-ring-buffer-safety",
-  "updated_at": "2026-12-06T05:45:17.055058+05:45",
-  "seed": 62719,
+  "updated_at": "2026-12-08T13:25:14.892933+05:45",
+  "seed": 27790,
   "expected_invariants": [
     "no_lost_events",
     "bounded_drift",
