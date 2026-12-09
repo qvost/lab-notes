@@ -141,3 +141,5 @@ All notable project changes are recorded here.
 - `2026-12-09 11:25`: docs(quantization): refine hnsw-binary-prefilter-recall analysis
 
 - `2026-12-09 11:25`: docs(rust): refine maybeuninit-ring-buffer-safety analysis
+
+- `2026-12-09 11:25`: docs(concurrency): refine spsc-cache-line-padding analysis
