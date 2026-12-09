@@ -137,3 +137,5 @@ All notable project changes are recorded here.
 - `2026-12-08 13:25`: docs(quantization): refine simd-avx512-l2-distance analysis
 
 - `2026-12-09 11:25`: docs(engine): refine seccomp-unotify-openat-filter analysis
+
+- `2026-12-09 11:25`: docs(quantization): refine hnsw-binary-prefilter-recall analysis
