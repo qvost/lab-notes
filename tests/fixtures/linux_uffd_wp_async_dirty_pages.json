@@ -1,8 +1,8 @@
 {
   "suite": "linux",
   "case": "uffd-wp-async-dirty-pages",
-  "updated_at": "2026-12-09T11:25:37.133575+05:45",
-  "seed": 93613,
+  "updated_at": "2026-12-10T15:17:34.379188+05:45",
+  "seed": 60074,
   "expected_invariants": [
     "no_lost_events",
     "bounded_drift",
