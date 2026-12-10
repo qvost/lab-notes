@@ -153,3 +153,5 @@ All notable project changes are recorded here.
 - `2026-12-09 11:25`: docs(linux): refine epoll-edge-drain-invariants analysis
 
 - `2026-12-10 15:17`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
+
+- `2026-12-10 15:17`: docs(quantization): refine simd-avx512-l2-distance analysis
