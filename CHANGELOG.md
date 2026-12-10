@@ -151,3 +151,5 @@ All notable project changes are recorded here.
 - `2026-12-09 11:25`: docs(linux): refine uffd-wp-async-dirty-pages analysis
 
 - `2026-12-09 11:25`: docs(linux): refine epoll-edge-drain-invariants analysis
+
+- `2026-12-10 15:17`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
