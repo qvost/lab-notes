@@ -38,3 +38,6 @@ Drop-safety invariants when recycling uninitialized slots in fixed-capacity lock
 
 ### Revision (2026-12-09 11:25:37 +0545)
 - Re-validated boundary conditions for `maybeuninit-ring-buffer-safety` under contention.
+
+### Revision (2026-12-11 09:09:11 +0545)
+- Re-validated boundary conditions for `maybeuninit-ring-buffer-safety` under contention.
