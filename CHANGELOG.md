@@ -169,3 +169,5 @@ All notable project changes are recorded here.
 - `2026-12-11 09:09`: docs(rust): refine maybeuninit-ring-buffer-safety analysis
 
 - `2026-12-11 09:09`: docs(linux): refine io-uring-sqpoll-batching analysis
+
+- `2026-12-11 09:09`: docs(engine): refine seccomp-unotify-openat-filter analysis
