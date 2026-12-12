@@ -179,3 +179,5 @@ All notable project changes are recorded here.
 - `2026-12-11 09:09`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
 
 - `2026-12-11 09:09`: docs(quantization): refine simd-avx512-l2-distance analysis
+
+- `2026-12-12 06:00`: docs(linux): refine io-uring-sqpoll-batching analysis
