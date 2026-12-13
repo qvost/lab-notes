@@ -197,3 +197,5 @@ All notable project changes are recorded here.
 - `2026-12-12 06:00`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
 
 - `2026-12-13 06:00`: docs(linux): refine epoll-edge-drain-invariants analysis
+
+- `2026-12-13 06:00`: docs(concurrency): refine spsc-cache-line-padding analysis
