@@ -219,3 +219,5 @@ All notable project changes are recorded here.
 - `2026-12-14 06:00`: docs(engine): refine seccomp-unotify-openat-filter analysis
 
 - `2026-12-14 06:00`: docs(rust): refine maybeuninit-ring-buffer-safety analysis
+
+- `2026-12-14 06:00`: docs(linux): refine epoll-edge-drain-invariants analysis
