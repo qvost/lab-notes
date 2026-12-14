@@ -2,7 +2,7 @@
   "suite": "rust",
   "case": "maybeuninit-ring-buffer-safety",
   "updated_at": "2026-12-14T06:00:16.336253+05:45",
-  "seed": 15381,
+  "seed": 55482,
   "expected_invariants": [
     "no_lost_events",
     "bounded_drift",
