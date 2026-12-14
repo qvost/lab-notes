@@ -211,3 +211,5 @@ All notable project changes are recorded here.
 - `2026-12-13 06:00`: docs(quantization): refine simd-avx512-l2-distance analysis
 
 - `2026-12-13 06:00`: docs(engine): refine seccomp-unotify-openat-filter analysis
+
+- `2026-12-14 06:00`: docs(linux): refine io-uring-sqpoll-batching analysis
