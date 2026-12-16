@@ -2,7 +2,7 @@
   "suite": "engine",
   "case": "seccomp-unotify-openat-filter",
   "updated_at": "2026-12-16T06:52:25.739356+05:45",
-  "seed": 70120,
+  "seed": 70308,
   "expected_invariants": [
     "no_lost_events",
     "bounded_drift",
