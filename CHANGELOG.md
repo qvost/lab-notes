@@ -251,3 +251,5 @@ All notable project changes are recorded here.
 - `2026-12-16 06:52`: docs(quantization): refine hnsw-binary-prefilter-recall analysis
 
 - `2026-12-16 06:52`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
+
+- `2026-12-16 06:52`: docs(engine): refine virtual-clock-monotonic-drift analysis
