@@ -257,3 +257,5 @@ All notable project changes are recorded here.
 - `2026-12-16 06:52`: docs(engine): refine virtual-clock-monotonic-drift analysis
 
 - `2026-12-17 08:06`: docs(quantization): refine hnsw-binary-prefilter-recall analysis
+
+- `2026-12-17 08:06`: docs(concurrency): refine spsc-cache-line-padding analysis
