@@ -279,3 +279,5 @@ All notable project changes are recorded here.
 - `2026-12-18 06:00`: docs(engine): refine virtual-clock-monotonic-drift analysis
 
 - `2026-12-18 06:00`: docs(engine): refine virtual-clock-monotonic-drift analysis
+
+- `2026-12-18 06:00`: docs(linux): refine uffd-wp-async-dirty-pages analysis
