@@ -1,8 +1,8 @@
 {
   "suite": "concurrency",
   "case": "hazard-pointer-epoch-reclamation",
-  "updated_at": "2026-12-18T06:00:32.625188+05:45",
-  "seed": 62694,
+  "updated_at": "2026-12-19T07:51:22.123325+05:45",
+  "seed": 27990,
   "expected_invariants": [
     "no_lost_events",
     "bounded_drift",
