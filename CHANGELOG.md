@@ -287,3 +287,5 @@ All notable project changes are recorded here.
 - `2026-12-18 06:00`: docs(quantization): refine simd-avx512-l2-distance analysis
 
 - `2026-12-18 06:00`: docs(rust): refine maybeuninit-ring-buffer-safety analysis
+
+- `2026-12-19 07:51`: docs(linux): refine epoll-edge-drain-invariants analysis
