@@ -295,3 +295,5 @@ All notable project changes are recorded here.
 - `2026-12-19 07:51`: docs(quantization): refine hnsw-binary-prefilter-recall analysis
 
 - `2026-12-19 07:51`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
+
+- `2026-12-19 07:51`: docs(linux): refine uffd-wp-async-dirty-pages analysis
