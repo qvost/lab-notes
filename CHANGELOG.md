@@ -323,3 +323,5 @@ All notable project changes are recorded here.
 - `2026-12-21 06:59`: docs(quantization): refine hnsw-binary-prefilter-recall analysis
 
 - `2026-12-21 06:59`: docs(concurrency): refine spsc-cache-line-padding analysis
+
+- `2026-12-21 06:59`: docs(linux): refine io-uring-sqpoll-batching analysis
