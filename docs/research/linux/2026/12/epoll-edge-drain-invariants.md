@@ -77,3 +77,6 @@ Handling EAGAIN starvation boundaries across multi-threaded epoll worker pools.
 
 ### Revision (2026-12-20 06:40:21 +0545)
 - Re-validated boundary conditions for `epoll-edge-drain-invariants` under contention.
+
+### Revision (2026-12-21 06:59:12 +0545)
+- Re-validated boundary conditions for `epoll-edge-drain-invariants` under contention.
