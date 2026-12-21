@@ -317,3 +317,5 @@ All notable project changes are recorded here.
 - `2026-12-21 06:59`: docs(linux): refine epoll-edge-drain-invariants analysis
 
 - `2026-12-21 06:59`: docs(engine): refine seccomp-unotify-openat-filter analysis
+
+- `2026-12-21 06:59`: docs(engine): refine seccomp-unotify-openat-filter analysis
