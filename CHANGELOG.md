@@ -319,3 +319,5 @@ All notable project changes are recorded here.
 - `2026-12-21 06:59`: docs(engine): refine seccomp-unotify-openat-filter analysis
 
 - `2026-12-21 06:59`: docs(engine): refine seccomp-unotify-openat-filter analysis
+
+- `2026-12-21 06:59`: docs(quantization): refine hnsw-binary-prefilter-recall analysis
