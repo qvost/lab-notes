@@ -327,3 +327,5 @@ All notable project changes are recorded here.
 - `2026-12-21 06:59`: docs(linux): refine io-uring-sqpoll-batching analysis
 
 - `2026-12-22 12:25`: docs(concurrency): refine spsc-cache-line-padding analysis
+
+- `2026-12-22 12:25`: docs(quantization): refine simd-avx512-l2-distance analysis
