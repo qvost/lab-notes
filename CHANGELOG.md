@@ -331,3 +331,5 @@ All notable project changes are recorded here.
 - `2026-12-22 12:25`: docs(quantization): refine simd-avx512-l2-distance analysis
 
 - `2026-12-22 12:25`: docs(quantization): refine hnsw-binary-prefilter-recall analysis
+
+- `2026-12-22 12:25`: docs(linux): refine epoll-edge-drain-invariants analysis
