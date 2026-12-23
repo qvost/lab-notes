@@ -345,3 +345,5 @@ All notable project changes are recorded here.
 - `2026-12-22 12:25`: docs(quantization): refine simd-avx512-l2-distance analysis
 
 - `2026-12-22 12:25`: docs(linux): refine io-uring-sqpoll-batching analysis
+
+- `2026-12-23 06:00`: docs(engine): refine virtual-clock-monotonic-drift analysis
