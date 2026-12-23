@@ -74,3 +74,6 @@ Zero-syscall submission queue polling under sustained 4KB random read saturation
 
 ### Revision (2026-12-22 12:25:36 +0545)
 - Re-validated boundary conditions for `io-uring-sqpoll-batching` under contention.
+
+### Revision (2026-12-23 06:00:16 +0545)
+- Re-validated boundary conditions for `io-uring-sqpoll-batching` under contention.
