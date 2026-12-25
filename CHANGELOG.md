@@ -377,3 +377,5 @@ All notable project changes are recorded here.
 - `2026-12-24 08:20`: docs(linux): refine epoll-edge-drain-invariants analysis
 
 - `2026-12-24 08:20`: docs(linux): refine uffd-wp-async-dirty-pages analysis
+
+- `2026-12-25 08:48`: docs(quantization): refine hnsw-binary-prefilter-recall analysis
