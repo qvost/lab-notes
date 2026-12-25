@@ -2,7 +2,7 @@
   "suite": "linux",
   "case": "epoll-edge-drain-invariants",
   "updated_at": "2026-12-25T08:48:18.679772+05:45",
-  "seed": 81882,
+  "seed": 48478,
   "expected_invariants": [
     "no_lost_events",
     "bounded_drift",
