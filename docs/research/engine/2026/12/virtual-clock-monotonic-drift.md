@@ -86,3 +86,6 @@ Deterministic tsc-to-nanosecond scaling with bounded drift injection in hermetic
 
 ### Revision (2026-12-23 06:00:16 +0545)
 - Re-validated boundary conditions for `virtual-clock-monotonic-drift` under contention.
+
+### Revision (2026-12-25 08:48:18 +0545)
+- Re-validated boundary conditions for `virtual-clock-monotonic-drift` under contention.
