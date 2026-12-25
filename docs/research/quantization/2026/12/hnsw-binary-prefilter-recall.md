@@ -125,3 +125,6 @@ Two-stage Hamming prefiltering followed by 8-bit scalar quantization rescoring a
 
 ### Revision (2026-12-25 08:48:18 +0545)
 - Re-validated boundary conditions for `hnsw-binary-prefilter-recall` under contention.
+
+### Revision (2026-12-25 08:48:18 +0545)
+- Re-validated boundary conditions for `hnsw-binary-prefilter-recall` under contention.
