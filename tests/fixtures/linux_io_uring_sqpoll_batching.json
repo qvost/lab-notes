@@ -1,8 +1,8 @@
 {
   "suite": "linux",
   "case": "io-uring-sqpoll-batching",
-  "updated_at": "2026-12-22T12:25:36.692885+05:45",
-  "seed": 59601,
+  "updated_at": "2026-12-25T08:48:18.679772+05:45",
+  "seed": 72433,
   "expected_invariants": [
     "no_lost_events",
     "bounded_drift",
