@@ -393,3 +393,5 @@ All notable project changes are recorded here.
 - `2026-12-25 08:48`: docs(concurrency): refine spsc-cache-line-padding analysis
 
 - `2026-12-26 06:00`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
+
+- `2026-12-26 06:00`: docs(quantization): refine simd-avx512-l2-distance analysis
