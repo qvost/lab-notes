@@ -401,3 +401,5 @@ All notable project changes are recorded here.
 - `2026-12-26 06:00`: docs(linux): refine uffd-wp-async-dirty-pages analysis
 
 - `2026-12-26 06:00`: docs(engine): refine seccomp-unotify-openat-filter analysis
+
+- `2026-12-26 06:00`: docs(linux): refine io-uring-sqpoll-batching analysis
