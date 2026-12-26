@@ -407,3 +407,5 @@ All notable project changes are recorded here.
 - `2026-12-26 06:00`: docs(engine): refine seccomp-unotify-openat-filter analysis
 
 - `2026-12-26 06:00`: docs(concurrency): refine spsc-cache-line-padding analysis
+
+- `2026-12-26 06:00`: docs(engine): refine virtual-clock-monotonic-drift analysis
