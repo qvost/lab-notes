@@ -110,3 +110,6 @@ Eliminating false sharing between atomic head and tail cursors on 64-byte cache 
 
 ### Revision (2026-12-25 08:48:18 +0545)
 - Re-validated boundary conditions for `spsc-cache-line-padding` under contention.
+
+### Revision (2026-12-26 06:00:23 +0545)
+- Re-validated boundary conditions for `spsc-cache-line-padding` under contention.
