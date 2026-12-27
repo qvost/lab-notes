@@ -425,3 +425,5 @@ All notable project changes are recorded here.
 - `2026-12-27 06:00`: docs(linux): refine uffd-wp-async-dirty-pages analysis
 
 - `2026-12-27 06:00`: docs(rust): refine maybeuninit-ring-buffer-safety analysis
+
+- `2026-12-27 06:00`: docs(concurrency): refine spsc-cache-line-padding analysis
