@@ -417,3 +417,5 @@ All notable project changes are recorded here.
 - `2026-12-27 06:00`: docs(engine): refine virtual-clock-monotonic-drift analysis
 
 - `2026-12-27 06:00`: docs(linux): refine epoll-edge-drain-invariants analysis
+
+- `2026-12-27 06:00`: docs(quantization): refine hnsw-binary-prefilter-recall analysis
