@@ -98,3 +98,6 @@ Intercepting filesystem metadata syscalls in userspace without ptrace stop-the-w
 
 ### Revision (2026-12-27 06:00:16 +0545)
 - Re-validated boundary conditions for `seccomp-unotify-openat-filter` under contention.
+
+### Revision (2026-12-28 06:00:22 +0545)
+- Re-validated boundary conditions for `seccomp-unotify-openat-filter` under contention.
