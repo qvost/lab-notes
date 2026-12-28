@@ -429,3 +429,5 @@ All notable project changes are recorded here.
 - `2026-12-27 06:00`: docs(concurrency): refine spsc-cache-line-padding analysis
 
 - `2026-12-28 06:00`: docs(quantization): refine hnsw-binary-prefilter-recall analysis
+
+- `2026-12-28 06:00`: docs(concurrency): refine spsc-cache-line-padding analysis
