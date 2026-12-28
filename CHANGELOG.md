@@ -439,3 +439,5 @@ All notable project changes are recorded here.
 - `2026-12-28 06:00`: docs(quantization): refine simd-avx512-l2-distance analysis
 
 - `2026-12-28 06:00`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
+
+- `2026-12-28 06:00`: docs(engine): refine seccomp-unotify-openat-filter analysis
