@@ -2,7 +2,7 @@
   "suite": "engine",
   "case": "virtual-clock-monotonic-drift",
   "updated_at": "2026-12-29T06:00:28.158600+05:45",
-  "seed": 22131,
+  "seed": 33681,
   "expected_invariants": [
     "no_lost_events",
     "bounded_drift",
