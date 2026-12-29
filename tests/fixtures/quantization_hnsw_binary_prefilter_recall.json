@@ -1,8 +1,8 @@
 {
   "suite": "quantization",
   "case": "hnsw-binary-prefilter-recall",
-  "updated_at": "2026-12-28T06:00:22.511108+05:45",
-  "seed": 17195,
+  "updated_at": "2026-12-29T06:00:28.158600+05:45",
+  "seed": 33452,
   "expected_invariants": [
     "no_lost_events",
     "bounded_drift",
