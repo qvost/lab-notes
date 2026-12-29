@@ -95,3 +95,6 @@ Tracking dirty page bitmaps via userfaultfd write-protection for sub-millisecond
 
 ### Revision (2026-12-29 06:00:28 +0545)
 - Re-validated boundary conditions for `uffd-wp-async-dirty-pages` under contention.
+
+### Revision (2026-12-29 06:00:28 +0545)
+- Re-validated boundary conditions for `uffd-wp-async-dirty-pages` under contention.
