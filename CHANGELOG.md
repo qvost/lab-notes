@@ -449,3 +449,5 @@ All notable project changes are recorded here.
 - `2026-12-29 06:00`: docs(engine): refine virtual-clock-monotonic-drift analysis
 
 - `2026-12-29 06:00`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
+
+- `2026-12-29 06:00`: docs(concurrency): refine spsc-cache-line-padding analysis
