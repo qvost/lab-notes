@@ -445,3 +445,5 @@ All notable project changes are recorded here.
 - `2026-12-28 06:00`: docs(quantization): refine hnsw-binary-prefilter-recall analysis
 
 - `2026-12-29 06:00`: docs(linux): refine uffd-wp-async-dirty-pages analysis
+
+- `2026-12-29 06:00`: docs(engine): refine virtual-clock-monotonic-drift analysis
