@@ -459,3 +459,5 @@ All notable project changes are recorded here.
 - `2026-12-30 06:00`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
 
 - `2026-12-30 06:00`: docs(linux): refine io-uring-sqpoll-batching analysis
+
+- `2026-12-30 06:00`: docs(engine): refine seccomp-unotify-openat-filter analysis
