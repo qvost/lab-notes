@@ -457,3 +457,5 @@ All notable project changes are recorded here.
 - `2026-12-29 06:00`: docs(rust): refine maybeuninit-ring-buffer-safety analysis
 
 - `2026-12-30 06:00`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
+
+- `2026-12-30 06:00`: docs(linux): refine io-uring-sqpoll-batching analysis
