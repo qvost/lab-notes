@@ -479,3 +479,5 @@ All notable project changes are recorded here.
 - `2026-12-31 06:00`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
 
 - `2026-12-31 06:00`: docs(linux): refine uffd-wp-async-dirty-pages analysis
+
+- `2026-12-31 06:00`: docs(engine): refine virtual-clock-monotonic-drift analysis
