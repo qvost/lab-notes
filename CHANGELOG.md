@@ -487,3 +487,5 @@ All notable project changes are recorded here.
 - `2026-12-31 06:00`: docs(engine): refine virtual-clock-monotonic-drift analysis
 
 - `2026-12-31 06:00`: docs(concurrency): refine spsc-cache-line-padding analysis
+
+- `2026-12-31 06:00`: docs(quantization): refine simd-avx512-l2-distance analysis
