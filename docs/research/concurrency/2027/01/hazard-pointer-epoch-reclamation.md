@@ -8,3 +8,6 @@ Comparing bounded hazard-pointer scan overhead against EBR under high thread chu
 
 ## Invariants & Observations
 - Verified memory ordering and cache-line alignment boundaries at `2027-01-01 06:00:40 +0545`.
+
+### Revision (2027-01-01 06:00:40 +0545)
+- Re-validated boundary conditions for `hazard-pointer-epoch-reclamation` under contention.
