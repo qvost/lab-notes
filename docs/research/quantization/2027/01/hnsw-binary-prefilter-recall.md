@@ -8,3 +8,6 @@ Two-stage Hamming prefiltering followed by 8-bit scalar quantization rescoring a
 
 ## Invariants & Observations
 - Verified memory ordering and cache-line alignment boundaries at `2027-01-01 06:00:40 +0545`.
+
+### Revision (2027-01-01 06:00:40 +0545)
+- Re-validated boundary conditions for `hnsw-binary-prefilter-recall` under contention.
