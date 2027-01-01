@@ -491,3 +491,5 @@ All notable project changes are recorded here.
 - `2026-12-31 06:00`: docs(quantization): refine simd-avx512-l2-distance analysis
 
 - `2027-01-01 06:00`: docs(rust): add maybeuninit-ring-buffer-safety analysis
+
+- `2027-01-01 06:00`: docs(concurrency): add hazard-pointer-epoch-reclamation analysis
