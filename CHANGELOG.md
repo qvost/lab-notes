@@ -507,3 +507,5 @@ All notable project changes are recorded here.
 - `2027-01-02 06:00`: docs(linux): add io-uring-sqpoll-batching analysis
 
 - `2027-01-02 06:00`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
+
+- `2027-01-02 06:00`: docs(concurrency): refine spsc-cache-line-padding analysis
