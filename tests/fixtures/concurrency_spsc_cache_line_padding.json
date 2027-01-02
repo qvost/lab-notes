@@ -2,7 +2,7 @@
   "suite": "concurrency",
   "case": "spsc-cache-line-padding",
   "updated_at": "2027-01-02T06:00:20.656890+05:45",
-  "seed": 20566,
+  "seed": 43662,
   "expected_invariants": [
     "no_lost_events",
     "bounded_drift",

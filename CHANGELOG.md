@@ -505,3 +505,5 @@ All notable project changes are recorded here.
 - `2027-01-02 06:00`: docs(engine): refine seccomp-unotify-openat-filter analysis
 
 - `2027-01-02 06:00`: docs(linux): add io-uring-sqpoll-batching analysis
+
+- `2027-01-02 06:00`: docs(concurrency): refine hazard-pointer-epoch-reclamation analysis
