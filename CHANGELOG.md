@@ -499,3 +499,5 @@ All notable project changes are recorded here.
 - `2027-01-01 06:00`: docs(rust): refine maybeuninit-ring-buffer-safety analysis
 
 - `2027-01-02 06:00`: docs(engine): add virtual-clock-monotonic-drift analysis
+
+- `2027-01-02 06:00`: docs(concurrency): refine spsc-cache-line-padding analysis
